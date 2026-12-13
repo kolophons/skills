@@ -1,0 +1,5 @@
+interface:
+  display_name: "Workflow Report"
+  short_description: "Extract post-hoc metrics from workflow transcripts"
+policy:
+  allow_implicit_invocation: false

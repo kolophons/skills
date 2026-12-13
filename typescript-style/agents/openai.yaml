@@ -1,0 +1,4 @@
+interface:
+  display_name: "TypeScript Style"
+  short_description: "Review TypeScript contracts, invariants, and failures"
+  default_prompt: "Use $typescript-style to review this TypeScript code for explicit contracts, construction-established invariants, readable records, and composable expected failures."

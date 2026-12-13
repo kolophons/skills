@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rust Style"
+  short_description: "Review Rust code for explicit semantic structure"
+  default_prompt: "Use $rust-style to review this Rust code for explicit types, errors, constants, and control flow."

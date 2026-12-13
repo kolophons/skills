@@ -1,0 +1,66 @@
+{
+  "schema": "workflow-report-metrics-v1",
+  "subject": null,
+  "core": {
+    "start": null,
+    "authorization_event": null,
+    "end": null,
+    "cutoff": null,
+    "elapsed_seconds": null,
+    "roles": null,
+    "total": {
+      "assistant_responses": null,
+      "summary_events": null,
+      "summary_usage_missing": null,
+      "assistant_zero_usage": null,
+      "tool_calls": null,
+      "tool_results": null,
+      "tool_result_errors": null,
+      "stop_reasons": null,
+      "models": null,
+      "usage": {
+        "input": null,
+        "output": null,
+        "cacheRead": null,
+        "cacheWrite": null,
+        "reasoning": null,
+        "totalTokens": null
+      },
+      "human_user_entries": null,
+      "received_companion_entries": null,
+      "catalog_cost_usd": null
+    },
+    "tool_names": null
+  },
+  "communications": {
+    "distinct_sends": null,
+    "open_actions": null,
+    "matrix": null,
+    "each_send_matched_one_received_copy": null
+  },
+  "review_and_intervention": {
+    "automated_review_passes": null,
+    "repair_cycles": null,
+    "operator_decision_episodes": null,
+    "operator_escalation_episodes": null,
+    "operator_correction_episodes": null,
+    "human_review_cycles": null,
+    "human_review_prompts": null,
+    "grouping_basis": null
+  },
+  "chronological_phases": null,
+  "selected_preparation": null,
+  "snapshots": null,
+  "outcome": {
+    "result": null,
+    "application_candidate": null,
+    "final_pr_head": null,
+    "merge_commit": null,
+    "source_ticket_status_at_report": null,
+    "qualification": null,
+    "deployment_authorized": null
+  },
+  "limitations": [
+    "Unfilled template: populate supported measurements and replace this note with specific coverage limits."
+  ]
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wayfind"
+  short_description: "Chart or revisit a plan in tk"
+policy:
+  allow_implicit_invocation: false
